@@ -1,11 +1,11 @@
-<h1 align="center">Hi, I'm Jejo 👋</h1>
+<h1 align="center">Hi, I'm Jejo</h1>
 
 <p align="center">
   <b>Full-Stack Developer &amp; Designer</b> · Metro Manila, Philippines 🇵🇭
 </p>
 
 <p align="center">
-  I build production-ready web and mobile applications — owning UI, backend APIs,<br/>
+  I build production-ready web and mobile applications, owning UI, backend APIs,<br/>
   databases, and deployment end to end.
 </p>
 
@@ -25,15 +25,15 @@
 
 ### What I do
 
-In tech since **2017**, building software since **2020** — I came to engineering the long way around: IT technician, then graphic designer, then UI/UX, then front end, and now full stack across the whole product. That path is the point: I care how a thing looks *and* how it holds up in production.
+In tech since **2017**, building software since **2020**. I came to engineering the long way around: IT technician, then graphic designer, then UI/UX, then front end, and now full stack across the whole product. That path is why I care how a thing looks *and* how it holds up in production.
 
-- **Mobile** — cross-platform apps with React Native + Expo, taken through App Store and Google Play review to release
-- **Web** — React, Next.js (App Router), and TypeScript with Tailwind, ShadCN, and Mantine
-- **Backend** — REST APIs in NestJS and Fastify, over PostgreSQL (Prisma) and MySQL/MariaDB (Drizzle), with Redis caching and BullMQ job queues
-- **Design** — UI/UX and visual design, so specs arrive as working interfaces instead of open questions
-- **End to end** — I own features from schema design through deployment rather than handing off at the seams
+- **Mobile**: cross-platform apps with React Native + Expo, taken through App Store and Google Play review to release
+- **Web**: React, Next.js (App Router), and TypeScript with Tailwind, ShadCN, and Mantine
+- **Backend**: REST APIs in NestJS and Fastify, over PostgreSQL (Prisma) and MySQL/MariaDB (Drizzle), with Redis caching and BullMQ job queues
+- **Design**: UI/UX and visual design, so specs arrive as working interfaces instead of open questions
+- **End to end**: I own features from schema design through deployment rather than handing off at the seams
 
-**Currently:** engineering at **DAO Labs** across a four-surface platform — a NestJS/PostgreSQL API, a Next.js web app, an admin console, and an Expo mobile app. Recent work has spanned an insert-only transaction ledger for the points system, analytics and reporting endpoints, Web3 wallet auth, scheduled scanners with health monitoring, and real-time updates over SSE. Also building the **SplenDoor** mobile app with the [Stackhaven](https://www.stackhaven.tech/) team.
+**Currently:** engineering at **DAO Labs** on a four-surface platform: a NestJS/PostgreSQL API, a Next.js web app, an admin console, and an Expo mobile app. I've built the insert-only transaction ledger behind the points system, the analytics and reporting endpoints, Web3 wallet auth, scheduled scanners with health monitoring, and real-time updates over SSE. Also building the SplenDoor mobile app with the [Stackhaven](https://www.stackhaven.tech/) team.
 
 A note on the repos below: most of my day-to-day work lives in private client and employer repositories, so what's public here is a subset.
 
@@ -92,23 +92,23 @@ A note on the repos below: most of my day-to-day work lives in private client an
 
 ### Featured work
 
-**🏥 [SplenDoor Care](https://splendoorcare.com/)** — 🚀 **live on both stores** — a full-stack in-home care management platform: care requests, caregiver scheduling, client records, invoicing, and online payments. I built the mobile app, the admin dashboard, and the API.
+**[SplenDoor Care](https://splendoorcare.com/)**: full-stack in-home care management. Care requests, caregiver scheduling, client records, invoicing, and online payments. I built the mobile app, the admin dashboard, and the API.
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6776341916)
 [![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.splendoorcare.app)
 
 > [`splendoor-app`](https://github.com/jjmrbldz/splendoor-app) (Expo / React Native) · [`splendoor-admin`](https://github.com/jjmrbldz/splendoor-admin) (React + Vite + Mantine) · [`splendoor-backend`](https://github.com/jjmrbldz/splendoor-backend) (Fastify + Drizzle + MariaDB)
 
-**💬 [Tazza 365](https://tazza365.com/)** — a community forum for betting systems, with categorized boards, user reviews, and admin-posted scam alerts.
+**[Tazza 365](https://tazza365.com/)**: a community forum for betting systems, with categorized boards, user reviews, and admin-posted scam alerts.
 > [`commforum-front`](https://github.com/jjmrbldz/commforum-front) (Next.js) · [`commforum-backoffice`](https://github.com/jjmrbldz/commforum-backoffice) (React + Vite)
 
-**🛍️ Avon Pateros** — an e-commerce site with AI-powered product search and recommendations, built as a college thesis.
+**Avon Pateros**: an e-commerce site with AI-powered product search and recommendations, built as a college thesis.
 > [`avon-user-nextjs`](https://github.com/jjmrbldz/avon-user-nextjs) (storefront) · [`avon-bo-nextjs`](https://github.com/jjmrbldz/avon-bo-nextjs) (admin dashboard)
 
-**🎴 Mini Baccarat** — a dealer-free online baccarat game with a typed, layered API behind it.
+**Mini Baccarat**: a dealer-free online baccarat game with a typed, layered API behind it.
 > [`mini-baccarat-api`](https://github.com/jjmrbldz/mini-baccarat-api) (Fastify + Drizzle) · [`mini-baccarat-fe`](https://github.com/jjmrbldz/mini-baccarat-fe) (React + Vite)
 
-**🌐 [Nipro Medical Philippines](https://nipro.com.ph/)** — corporate, SEO-optimized site with structured product listings and job posting pages.
+**[Nipro Medical Philippines](https://nipro.com.ph/)**: corporate, SEO-optimized site with structured product listings and job posting pages.
 
 <sub>More, with screenshots and demo videos, at <a href="https://jejo.stackhaven.tech/">jejo.stackhaven.tech</a>.</sub>
 
@@ -116,7 +116,7 @@ A note on the repos below: most of my day-to-day work lives in private client an
 
 ### Certifications
 
-**Meta Front-End Developer track** *(via Coursera)* — every credential below is publicly verifiable.
+**Meta Front-End Developer track** *(via Coursera)*. Each credential links to its verification page.
 
 | Certification | Issued | Credential |
 | --- | --- | --- |
@@ -138,6 +138,6 @@ A note on the repos below: most of my day-to-day work lives in private client an
 
 ### Get in touch
 
-📄 [Portfolio &amp; CV](https://jejo.stackhaven.tech/) · 💼 [LinkedIn](https://www.linkedin.com/in/jjmrbldz/) · 🎨 [Behance](https://www.behance.net/jjmrbldz) · ✉️ jejo.baldoza@gmail.com
+[Portfolio &amp; CV](https://jejo.stackhaven.tech/) · [LinkedIn](https://www.linkedin.com/in/jjmrbldz/) · [Behance](https://www.behance.net/jjmrbldz) · jejo.baldoza@gmail.com
 
 <sub>Open to full-stack, front-end, and React Native work.</sub>
