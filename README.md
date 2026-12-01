@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Jejo</h1>
 
 <p align="center">
-  <b>Full-Stack Developer &amp; Designer</b> · Metro Manila, Philippines 🇵🇭
+  <b>Full-Stack AI Engineer</b> · Taguig City, Philippines 🇵🇭
 </p>
 
 <p align="center">
-  I build production-ready web and mobile applications, owning UI, backend APIs,<br/>
-  databases, and deployment end to end.
+  I build LLM-powered web and mobile products end to end:<br/>
+  interface, API, data, and deploys.
 </p>
 
 <p align="center">
@@ -27,19 +27,40 @@
 
 In tech since **2017**, building software since **2020**. I came to engineering the long way around: IT technician, then graphic designer, then UI/UX, then front end, and now full stack across the whole product. That path is why I care how a thing looks *and* how it holds up in production.
 
+- **AI products**: LLM features with Claude, OpenAI, and Grok, such as vision checks, structured outputs, tool calling, and streaming, with spend controls and measured accuracy
+- **Agentic engineering**: I ship with Claude Code, using written specs and decision logs, parallel sessions in git worktrees, and tests and CI as the gate
 - **Mobile**: cross-platform apps with React Native + Expo, taken through App Store and Google Play review to release
 - **Web**: React, Next.js (App Router), and TypeScript with Tailwind, ShadCN, and Mantine
 - **Backend**: REST APIs in NestJS and Fastify, over PostgreSQL (Prisma) and MySQL/MariaDB (Drizzle), with Redis caching and BullMQ job queues
 - **Design**: UI/UX and visual design, so specs arrive as working interfaces instead of open questions
 - **End to end**: I own features from schema design through deployment rather than handing off at the seams
 
-**Currently:** engineering at **DAO Labs** on a four-surface platform: a NestJS/PostgreSQL API, a Next.js web app, an admin console, and an Expo mobile app. I've built the insert-only transaction ledger behind the points system, the analytics and reporting endpoints, Web3 wallet auth, scheduled scanners with health monitoring, and real-time updates over SSE. Also building the SplenDoor mobile app with the [Stackhaven](https://www.stackhaven.tech/) team.
+**Currently:** Senior Software Engineer at **DAO Labs**, and the sole developer since August 2026 across about 17 repositories. I built [Image Optimiser](https://jejo.stackhaven.tech/work/ai-brand-image-studio), an AI-checked brand image studio live on two hubs, and [Alter Ego Studio](https://jejo.stackhaven.tech/work/alter-ego-studio), an AI persona studio behind spend ceilings, lookalike screening, and per-person encryption. I also built the AI content report inside the DAO Labs hub, the insert-only transaction ledger behind the points system, the analytics and reporting endpoints, Web3 wallet auth, scheduled scanners with health monitoring, and real-time updates over SSE. Through [Stackhaven](https://www.stackhaven.tech/) I build and maintain client platforms.
 
 A note on the repos below: most of my day-to-day work lives in private client and employer repositories, so what's public here is a subset.
 
 ---
 
+### AI work
+
+Case studies with the design decisions and measured results, on [jejo.stackhaven.tech](https://jejo.stackhaven.tech/#work).
+
+- **[Image Optimiser](https://jejo.stackhaven.tech/work/ai-brand-image-studio)**: Claude vision checks every upload before it can be exported. It judged all 52 labelled calibration images correctly at a median model cost of 1.5 cents per image, and every check is held to an approved budget.
+- **[Alter Ego Studio](https://jejo.stackhaven.tech/work/alter-ego-studio)**: AI personas that prepare their owners' posts, with Claude, fal.ai, and Amazon Rekognition behind spend ceilings and lookalike screening. On staging with testers.
+- **[Streaming AI assistant](https://jejo.stackhaven.tech/work/streaming-ai-assistant)**: tool-calling chat on the OpenAI Responses API for a real-money platform, with read-only tools scoped to the player, prompt caching, quotas, and cost per conversation.
+- **[AI content report](https://jejo.stackhaven.tech/work/ai-content-report)**: code measures every number and Claude writes the narrative as structured output, with prompt caching and batch pricing for scheduled runs.
+
+---
+
 ### Tech stack
+
+**AI**
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![xAI Grok](https://img.shields.io/badge/xAI_Grok-000000?style=flat-square)
+![fal.ai](https://img.shields.io/badge/fal.ai-5C3EE8?style=flat-square)
+![Amazon Rekognition](https://img.shields.io/badge/Amazon_Rekognition-232F3E?style=flat-square)
 
 **Languages**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -92,14 +113,16 @@ A note on the repos below: most of my day-to-day work lives in private client an
 
 ### Featured work
 
-**[SplenDoor Care](https://splendoorcare.com/)**: full-stack in-home care management. Care requests, caregiver scheduling, client records, invoicing, and online payments. I built the mobile app, the admin dashboard, and the API.
+**[SplenDoor Care](https://splendoorcare.com/)**: full-stack in-home care management. Care requests, caregiver scheduling, client records, invoicing, and online payments. I built the mobile app, the admin dashboard, and the API as the only engineer, the first version in about three months, and now maintain it on a monthly retainer.
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6776341916)
 [![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.splendoorcare.app)
 
 > [`splendoor-app`](https://github.com/jjmrbldz/splendoor-app) (Expo / React Native) · [`splendoor-admin`](https://github.com/jjmrbldz/splendoor-admin) (React + Vite + Mantine) · [`splendoor-backend`](https://github.com/jjmrbldz/splendoor-backend) (Fastify + Drizzle + MariaDB)
 
-**[Tazza 365](https://tazza365.com/)**: a community forum for betting systems, with categorized boards, user reviews, and admin-posted scam alerts.
+**[PlayNeon](https://jejo.stackhaven.tech/work/real-money-gaming-platform)**: a licensed real-money gaming platform for the Philippine market, built as the only engineer: a NestJS and PostgreSQL API with append-only ledgers, three Next.js apps, a game-vendor gateway, and a streaming AI assistant. Private client code; the case study has the details.
+
+**[Tazza 365](https://tazza365.com/)**: a community forum for betting systems in the Korean market, with categorized boards, user reviews, and admin-posted scam alerts.
 > [`commforum-front`](https://github.com/jjmrbldz/commforum-front) (Next.js) · [`commforum-backoffice`](https://github.com/jjmrbldz/commforum-backoffice) (React + Vite)
 
 **Avon Pateros**: an e-commerce site with AI-powered product search and recommendations, built as a college thesis.
@@ -140,4 +163,4 @@ A note on the repos below: most of my day-to-day work lives in private client an
 
 [Portfolio &amp; CV](https://jejo.stackhaven.tech/) · [LinkedIn](https://www.linkedin.com/in/jjmrbldz/) · [Behance](https://www.behance.net/jjmrbldz) · jejo.baldoza@gmail.com
 
-<sub>Open to full-stack, front-end, and React Native work.</sub>
+<sub>For client projects, see [Stackhaven](https://www.stackhaven.tech/).</sub>
