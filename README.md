@@ -17,7 +17,6 @@
 <p align="center">
   <a href="https://jejo.stackhaven.tech/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/jjmrbldz/">LinkedIn</a> ·
-  <a href="https://www.behance.net/jjmrbldz">Behance</a> ·
   <a href="https://www.stackhaven.tech/">Stackhaven</a>
 </p>
 
@@ -161,6 +160,6 @@ Case studies with the design decisions and measured results, on [jejo.stackhaven
 
 ### Get in touch
 
-[Portfolio &amp; CV](https://jejo.stackhaven.tech/) · [LinkedIn](https://www.linkedin.com/in/jjmrbldz/) · [Behance](https://www.behance.net/jjmrbldz) · jejo.baldoza@gmail.com
+[Portfolio &amp; CV](https://jejo.stackhaven.tech/) · [LinkedIn](https://www.linkedin.com/in/jjmrbldz/) · jejo.baldoza@gmail.com
 
 <sub>For client projects, see [Stackhaven](https://www.stackhaven.tech/).</sub>
